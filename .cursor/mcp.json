@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jetro": {
+      "type": "stdio",
+      "command": "C:\\Users\\jlc254\\.jetro\\runtime\\node-win32-x64.exe",
+      "args": [
+        "C:\\Users\\jlc254\\.jetro\\mcp-server\\index.js"
+      ],
+      "env": {
+        "JET_WORKSPACE": "c:\\Users\\jlc254\\Music\\colabs.v2.wiki",
+        "JET_API_URL": "https://api.jetro.ai",
+        "PATH": "C:\\Users\\jlc254\\.jetro\\runtime;C:\\Program Files\\Microsoft SDKs\\Azure\\CLI2\\wbin;C:\\Python314\\Scripts\\;C:\\Python314\\;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\Git\\cmd;C:\\Program Files\\nodejs\\;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\cursor\\resources\\app\\bin;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Program Files\\GitHub CLI\\;C:\\Program Files\\PowerShell\\7\\;C:\\Users\\jlc254\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Qoder\\bin;C:\\Users\\jlc254\\AppData\\Roaming\\npm;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Windsurf\\bin;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Ollama;C:\\Users\\jlc254\\.bun\\bin;C:\\Users\\jlc254\\AppData\\Local\\cursor-agent;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Kiro\\bin;C:\\Users\\jlc254\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\jlc254\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\jlc254\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+      }
+    }
+  }
+}
