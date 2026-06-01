@@ -1,0 +1,36 @@
+# Kiro IDE
+.kiro/
+
+# Jetro local data tool
+.jetro/
+
+# Cursor IDE
+.cursor/
+
+# Qodo AI
+.qodo/
+
+# GitHub Copilot workspace config
+.github/
+
+# MCP config
+.mcp.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temp files
+*.swp
+*.swo
+*~
+
+# Local data files
+data/
+
+# Agent rule files (IDE-specific, not wiki content)
+.agents/
+.windsurfrules
+AGENT.md
+CLAUDE.md
